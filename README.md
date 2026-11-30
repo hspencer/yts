@@ -26,6 +26,7 @@ Sitio web oficial de **YTS** (Martín Campusano, Simón Miranda y Paul Spencer),
 ## 1. Reglas generales del mail
 
 - **Un mail por cosa.** Un lanzamiento = un mail. Una tocata = otro mail. No mezclar.
+  - **Única excepción:** un lanzamiento y la noticia que lo anuncia van **juntos en el mismo mail** (asunto `[YTS web] Release: …`), porque se publican al mismo tiempo.
 - **Asunto con este formato**, así se encuentra fácil:
   - `[YTS web] Release: NOMBRE DEL TEMA`
   - `[YTS web] Noticia: TÍTULO`
@@ -42,7 +43,7 @@ Sitio web oficial de **YTS** (Martín Campusano, Simón Miranda y Paul Spencer),
 
 Para cada single, EP, álbum o live session que sale en plataformas. Se crea su ficha en [ytsmusica.com/releases](https://ytsmusica.com/releases/).
 
-> Normalmente también conviene una **noticia** que lo anuncie (ver [3.1](#31-anuncio-de-lanzamiento)). Se pueden pedir las dos cosas en el mismo mail.
+> Normalmente también conviene una **noticia** que lo anuncie (ver [3.1](#31-anuncio-de-lanzamiento)). Esa noticia va **en este mismo mail**: pegar la plantilla de noticia debajo de la del lanzamiento (es la única excepción a "un mail por cosa").
 
 ### Plantilla para copiar
 
