@@ -18,7 +18,7 @@ Por primera vez tocamos en Santiago, y lo hacemos por partida doble ✨: dos pre
 ##### 🌱 Sesión en vivo · Spot La Plantería
 **Sábado 12 de diciembre · 20:00 · Entrada liberada**
 
-La primera cita es en La Plantería, donde lanzaremos nuestro nuevo EP en una sesión íntima y cercana 🎤. Un formato cuidado, sin distracciones, ideal para escuchar el estreno con atención y sentir las canciones de cerca. La entrada es liberada, pero hay que reservar.
+La primera cita es en La Plantería, donde lanzaremos nuestro nuevo EP, ***"AMOR Y/O ALGO MÁS (?)"***, en una sesión íntima y cercana 🎤. Un formato cuidado, sin distracciones, ideal para escuchar el estreno con atención y sentir las canciones de cerca. La entrada es liberada, pero hay que reservar: la dirección exacta se entrega junto con la entrada 🤫.
 
 [Reserva tu entrada en Trama BPM 🎟️](https://www.tramabpm.com/yts/yts-sesion-en-vivo-en-spot-la-planteria)
 
