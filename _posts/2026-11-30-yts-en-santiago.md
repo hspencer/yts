@@ -7,6 +7,16 @@ image: /assets/images/posts/yts-en-santiago-flyers.jpg
 venue: "Clandestina Music Bar"
 venue_address: "Antonia López de Bello 0108, Barrio Bellavista, Santiago, Chile"
 event_date: 2026-12-18T18:00:00-03:00
+events:
+  - name: "YTS: sesión en vivo en Spot La Plantería"
+    venue: "Spot La Plantería"
+    venue_address: "Plaza de Armas, Santiago Centro, Chile"
+    event_date: 2026-12-12T20:00:00-03:00
+  - name: "YTS en Santiago: banda completa en Clandestina Music Bar"
+    venue: "Clandestina Music Bar"
+    venue_address: "Antonia López de Bello 0108, Barrio Bellavista, Santiago, Chile"
+    event_date: 2026-12-18T18:00:00-03:00
+    end_date: 2026-12-18T20:00:00-03:00
 ---
 
 ![Flyers de YTS en Santiago: a la izquierda, Clandestina Music Bar el 18 de diciembre; a la derecha, sesión en vivo en Spot La Plantería el sábado 12 de diciembre](/assets/images/posts/yts-en-santiago-flyers.jpg)

@@ -136,6 +136,8 @@ entity NewsPost {
     venue: String?                         -- obligatorio para live_show
     venue_address: String?                 -- obligatorio para live_show (JSON-LD)
     event_date: SpanishDate?              -- obligatorio para live_show
+    -- Varias fechas en un post: lista opcional `events` (name, venue, venue_address,
+    -- event_date, end_date?) en el frontmatter; emite un MusicEvent por ítem.
     body: String
     status: PublicationStatus
 

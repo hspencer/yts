@@ -1,18 +1,25 @@
 {%- comment -%}
-  JSON-LD schema.org/MusicEvent — ficha de una tocata.
-  Requiere los campos `venue`, `venue_address` y `event_date` en el frontmatter
-  del post. Si alguno falta, el schema no se emite (evitamos JSON-LD
+  JSON-LD schema.org/MusicEvent — ficha de una o más tocatas.
+  Un evento: campos `venue`, `venue_address` y `event_date` en el frontmatter.
+  Varios eventos: lista `events:` con `name`, `venue`, `venue_address`,
+  `event_date` y opcional `end_date` por ítem (tiene prioridad sobre los campos sueltos).
+  Si falta algún campo obligatorio, ese evento no se emite (evitamos JSON-LD
   incompleto que Google marca como error).
   Incluido desde `_layouts/post.html` cuando page.kind = live_show.
 {%- endcomment -%}
-{%- if page.venue and page.venue_address and page.event_date -%}
+{%- if page.events -%}{%- assign evs = page.events -%}{%- else -%}{%- assign evs = "" | split: "" | push: page -%}{%- endif -%}
+{%- for ev in evs -%}
+{%- if ev.venue and ev.venue_address and ev.event_date -%}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "MusicEvent",
-  "name": {{ page.title | jsonify }},
+  "name": {{ ev.name | default: page.title | jsonify }},
   "url": "{{ page.url | absolute_url }}",
-  "startDate": "{{ page.event_date | date_to_xmlschema }}",
+  "startDate": "{{ ev.event_date | date_to_xmlschema }}",
+  {%- if ev.end_date %}
+  "endDate": "{{ ev.end_date | date_to_xmlschema }}",
+  {%- endif %}
   "eventStatus": "https://schema.org/EventScheduled",
   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
   "inLanguage": "es",
@@ -23,8 +30,8 @@
   },
   "location": {
     "@type": "Place",
-    "name": {{ page.venue | jsonify }},
-    "address": {{ page.venue_address | jsonify }}
+    "name": {{ ev.venue | jsonify }},
+    "address": {{ ev.venue_address | jsonify }}
   }
   {%- if page.image -%}
   ,
@@ -33,3 +40,4 @@
 }
 </script>
 {%- endif -%}
+{%- endfor -%}
